@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
-    return jsonify({"message": "Deploy automatizado funcionando! 🚀", "status": "success"})
+    return jsonify({"message": "Pipeline CI/CD atualizado! 🚀", "status": "success"})
 
 # O bloco abaixo só é usado local.
 if __name__ == '__main__':
